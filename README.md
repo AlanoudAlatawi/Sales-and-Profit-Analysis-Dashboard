@@ -1,4 +1,5 @@
 Sales & Profit Analysis Dashboard
+![Dashboard Preview](dashboard-preview.png)
 
 An interactive Power BI dashboard built to explore sales performance and profitability using the Sample Superstore dataset.
 
